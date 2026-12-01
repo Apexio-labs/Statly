@@ -11,13 +11,13 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "i18next": "26.5.12",
-    "react-i18next": "17.1.9"
+    "i18next": "27.2.10",
+    "react-i18next": "18.0.3"
   },
   "peerDependencies": {
     "react": "19.3.1"
   },
   "devDependencies": {
-    "vitest": "5.0.5"
+    "vitest": "5.1.2"
   }
 }
